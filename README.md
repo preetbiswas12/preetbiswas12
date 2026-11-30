@@ -38,7 +38,7 @@
     </td>
     <td>
       <a href="https://git.io/streak-stats">
-        <img src="https://streak-stats.demolab.com?user=preetbiswas12&theme=dark&hide_border=true&timezone=5%3A30&date_format=j%20M%5B%20Y%5D" alt="GitHub Streak" />
+        <img src="https://streak-stats.demolab.com?user=preetbiswas12&theme=dark&hide_border=true&timezone=IST&date_format=j%20M%5B%20Y%5D" alt="GitHub Streak" />
       </a>
     </td>
   </tr>
