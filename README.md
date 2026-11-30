@@ -34,7 +34,7 @@
 <table>
   <tr>
     <td>
-      <img src="https://github-readme-stats.vercel.app/api?username=preetbiswas12&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true" />
+      <img src="https://github-readme-stats-sigma-gules-14.vercel.app/api?username=preetbiswas12&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true" />
     </td>
     <td>
       <a href="https://git.io/streak-stats">
@@ -45,7 +45,6 @@
 </table>
 
 </div>
-
 
 ---
 
@@ -74,6 +73,7 @@
 ### 🤖 AI, Hardware & Embedded
 <img src="https://skillicons.dev/icons?i=pytorch,arduino,raspberrypi&theme=dark" />
 
+</div>
 
 ---
 
@@ -82,7 +82,6 @@
 # 🏆 **GITHUB TROPHIES CABINET** 🏆
 
 [![trophy](https://github-trophies.vercel.app/?username=preetbiswas12&theme=tokyonight)](https://github.com/lucthienphong1120/github-trophies.git)
-
 
 </div>
 
@@ -96,41 +95,46 @@
 
 ---
 
-
 <div align="center">
 
 # 🌐 **Let's Connect** 🌐
 
-<div align="center">
+### 💬 Got an idea, a bug, or a hackathon team to fill? Hit me up.
+
+<br/>
 
 <a href="https://linkedin.com/in/preet-biswas" target="_blank">
-  <img src="https://skillicons.dev/icons?i=linkedin&theme=dark" height="48" />
+  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
 </a>
-&nbsp;&nbsp;
-<a href="https://stackoverflow.com/users/30453579/preet-biswas" target="_blank">
-  <img src="https://skillicons.dev/icons?i=stackoverflow&theme=dark" height="48" />
-</a>
-&nbsp;&nbsp;
+&nbsp;
 <a href="https://x.com/preetb2006" target="_blank">
-  <img src="https://skillicons.dev/icons?i=twitter&theme=dark" height="48" />
+  <img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" />
+</a>
+&nbsp;
+<a href="https://stackoverflow.com/users/30453579/preet-biswas" target="_blank">
+  <img src="https://img.shields.io/badge/Stack_Overflow-F58025?style=for-the-badge&logo=stackoverflow&logoColor=white" alt="Stack Overflow" />
+</a>
+&nbsp;
+<a href="https://github.com/preetbiswas12" target="_blank">
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
 </a>
 
-</div>
+<br/><br/>
 
----
+🟢 **Open to:** freelance backend & DevOps • open-source collabs • hackathon teams
 
-**Let's have a Coffee together! ☕**
+<br/>
 
-[![Buy Me A Coffee](https://cdn.buymeacoffee.com/buttons/v2/default-black.png)](https://www.buymeacoffee.com/preetbiswas12)
+<a href="https://www.buymeacoffee.com/preetbiswas12" target="_blank">
+  <img src="https://img.shields.io/badge/Buy_Me_A_Coffee-FFDD00?style=for-the-badge&logo=buymeacoffee&logoColor=black" alt="Buy Me A Coffee" />
+</a>
 
-
-
-</div>
+<br/><br/>
 
 <img src="https://komarev.com/ghpvc/?username=preetbiswas12&label=VISITORS&color=063C5E&style=for-the-badge&labelColor=080808" alt="Profile Views"/>
 
-**Catch you on the flip side!**
+**Catch you on the flip side! ✌️**
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:316FF7,100:063C5E&height=120&section=footer" width="100%" alt="footer" />
 
 </div>
-
----
